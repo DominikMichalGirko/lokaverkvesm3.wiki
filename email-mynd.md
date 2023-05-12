@@ -1,0 +1,1 @@
+![email mynd](https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/email)
