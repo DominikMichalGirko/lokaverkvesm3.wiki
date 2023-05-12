@@ -1,1 +1,1 @@
-https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd3
+![mynd3](https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd3)https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd3
