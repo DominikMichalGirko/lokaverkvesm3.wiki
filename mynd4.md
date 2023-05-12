@@ -1,0 +1,1 @@
+![mynd4](https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd4)
