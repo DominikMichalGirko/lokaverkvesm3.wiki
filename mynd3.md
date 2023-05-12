@@ -1,0 +1,1 @@
+https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd3
