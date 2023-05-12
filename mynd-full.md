@@ -1,0 +1,1 @@
+![mynd full](https://github.com/DominikMichalGirko/lokaverkvesm3/blob/main/mynd%20full)
